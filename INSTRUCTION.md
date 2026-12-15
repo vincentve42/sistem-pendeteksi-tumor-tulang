@@ -5,8 +5,7 @@
 2. Pilih paket aplikasi sesuai dengan perangkat yang digunakan:
 - CUDA (Nvdia): Gunakan paket ini apabila komputer memiliki GPU Nvdia yang mendukung CUDA
 - CPU: Gunakan paket ini apabila komputer tidak memiliki GPU Nvdia yang mendukung CUDA
-#### Catatan:
-Cukup pilih salah satu paket yang sesuai dengan perangkat yang digunakan.
+##### Catatan: Cukup pilih salah satu paket yang sesuai dengan perangkat yang digunakan.
 3. Tunggu hingga proses pengunduhan selesai
 4. Ekstrak file hasil unduhan
 
