@@ -1,6 +1,6 @@
 # PANDUAN PENGGUNAAN BoneCancerDetection
 
-### 1. Unduh Aplikasi
+## 1. Unduh Aplikasi
 1. Buka file README.md, cari bagian Aplikasi
 2. Pilih paket aplikasi sesuai dengan perangkat yang digunakan:
 - CUDA (Nvdia): Gunakan paket ini apabila komputer memiliki GPU Nvdia yang mendukung CUDA
@@ -9,7 +9,7 @@
 3. Tunggu hingga proses pengunduhan selesai
 4. Ekstrak file hasil unduhan
 
-### 2. Menjalankan Aplikasi
+## 2. Menjalankan Aplikasi
 1. Buka folder hasil ekstraksi
 2. Cari dan jalankan aplikasi bernama BoneCancerDetection
 3. Pada bagian 'Input Gambar X-Ray', klik tombol 'Browse...' 
@@ -21,7 +21,7 @@
 - Heatmap Grad-CAM: Visualisasi area pada gambar yang menjadi perhatian model ketika melakukan prediksi. Area yang ditandai dengan warna merah atau kuning menunjuukan bagian yang mendapat perhatian lebih besar dari model.
 - Hasil Prediksi: Kelas hasil prediksi model, yaitu Normal, Benign, atau Malignant, beserta presentase skor untuk setiap kelas.
 
-### 3. Menyimpan Heatmap dan Membaca Hasil
+## 3. Menyimpan Heatmap dan Membaca Hasil
 1. Klik tombol 'Simpan Heatmap' untuk menyimpan hasil heatmap.
 2. Hasil prediksi ditampikan pada bagian 'Hasil Prediksi'. Kelas yang ditampilkan sebagai hasil utama merupakan kelas dengan skor prediksi tertinggi dari model. Heatmap Grad-CAM berfungsi sebagai visualisasi untuk membantu melihat bagian gambar yang paling diperhatikan model.
 
