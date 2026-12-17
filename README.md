@@ -15,3 +15,7 @@ https://www.kaggle.com/code/anzumshreya/bone-tumor
 https://drive.google.com/file/d/13mF7AlQ2AYAQ2KA08phd2DTGa-jB-BbM/view?usp=sharing
 #### CPU
 https://drive.google.com/file/d/1fs4P8lTM6axbE-2UP-Hh73XXxWih1QXL/view?usp=sharing
+
+### Cara Penggunaan
+
+[Klik disini](https://github.com/vincentve42/sistem-pendeteksi-tumor-tulang/blob/main/INSTRUCTION.md)
