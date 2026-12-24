@@ -2,10 +2,10 @@
 
 ### Dataset
 
-Sudah dipisah (buat testing sama train)
+Sudah dipisah (buat testing sama train):
 https://drive.google.com/file/d/1JvPlPaQf4JwQq1Iyt4lJtX7cDZ8X6LeS/view?usp=sharing
 
-Original
+Original:
 https://www.kaggle.com/code/anzumshreya/bone-tumor
 
 
